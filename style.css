@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: "Roboto", sans-serif;
+}
+
+
+
+body {
+    background-color: #1d1d1f;
+    box-sizing: border-box;
+}
+
+/* configuracion de la barra de navegacion */
+header{
+    height: 6vh;
+}
+footer{
+    height: 7vh;
+}
+main{
+    height: 87vh;
+}
+
+.nav {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+/* Ajuste de imagenes */
+.img {
+    width: 3.5rem;
+    padding: 1rem;
+    color: white;
+}
+
+.img:hover{
+    cursor: pointer;
+    width: 3.3rem;
+}
+
+/* Ajuste de los link de navegacion */
+.link {
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: white;
+    padding: 1rem;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+/* Configuracion del main */
+.cuerpo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo {
+    font-size: 8rem;
+    color: white;
+    padding-bottom: 3rem;
+}
+
+/* Confiuración del input */
+.content-input{
+    display: flex;
+    align-items: center;
+}
+
+.input {
+    border-radius: 5rem;
+    width: 70rem;
+    height: 5rem;
+    background-color: rgb(95, 94, 94);
+    border-style: none;
+    position: relative;
+    padding-left: 6rem;
+    font-size: 2rem;
+}
+
+.lupa {
+    position: absolute;
+    width: 2rem;
+    z-index: 1;
+    margin-left: 2rem;
+    color: white;
+}
+
+.modo {
+    padding: 0.7rem;
+    background-color: rgb(113, 110, 110);
+    border-style: none;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.modo:hover {
+    border: blue solid 0.1rem;    
+}
+
+.lupa2 {
+    font-size: 2.4rem;
+}
+
+.contain-icons{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    color: white;
+    padding-left: 59rem;
+}
+
+.micro, .lens {
+    padding-right: 1.5rem;
+}
+
+.micro:hover, .lens:hover, .desk:hover, .lupa:hover {
+    cursor: pointer;
+}
+
+.input:hover{
+    background-color: rgb(113, 110, 110);
+}
+
+.cont-btn {
+    padding-top: 4rem;
+
+}
+
+.uno {
+    margin-right: 2rem;
+}
+
+.btn {
+    border-radius: 0.7rem;
+    width: 15rem;
+    height: 4rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: white;
+    background-color: #303134;
+    border-style: none;
+}
+
+.btn:hover{
+    cursor: pointer;
+    border: solid gray 0.1rem;
+}
+
+.disponible {
+    font-size: 1.3rem;
+    padding-top: 3.9rem;
+    color: gray;
+}
+
+.espa {
+    text-decoration: none;
+    font-size: 1.3rem;
+    color: rgb(99, 184, 187);
+}
+
+/* Ajuste del footer */
+.region {
+    background-color: rgba(0, 0, 0, 0.452);
+    color: white;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    padding-left: 2.5rem;
+}
+
+.pie {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.452);
+    color: white;
+    justify-content: space-between;
+    height: 65%;
+    margin-top: 0.2rem;
+    padding-left: 2rem;
+    align-items: center;
+}
+
+.izquierda {
+    display: flex;
+    gap: 2rem;
+    font-size: 1.5rem;
+    align-items: center;
+    height: 2.2rem;
+}
+
+.derecha {
+    display: flex;
+    gap: 2rem;
+    font-size: 1.5rem;
+    align-items: center;
+    height: 2.2rem;
+}
+
